@@ -46,6 +46,7 @@
 
     </dependencies>
 
+    <!-- Плагины -->
     <build>
         <plugins>
             <plugin>
