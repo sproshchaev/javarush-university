@@ -14,13 +14,13 @@ public class QuestStep {
 
     }
 
-    public QuestStep(String id, String text, String nextStepId2, String option1, String option2, String nextStepId1) {
+    public QuestStep(String id, String text, String option1, String option2, String nextStepId1, String nextStepId2) {
         this.id = id;
         this.text = text;
-        this.nextStepId2 = nextStepId2;
         this.option1 = option1;
         this.option2 = option2;
         this.nextStepId1 = nextStepId1;
+        this.nextStepId2 = nextStepId2;
     }
 
     public String getId() {
