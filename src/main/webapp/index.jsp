@@ -1,21 +1,22 @@
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
     <head>
-        <title>Космический квест</title>
+        <title>Космический квест II. Начало</title>
     </head>
 
     <body>
-        <h1>Добро пожаловать на борт!</h1>
-        <p>Вы стоите в космическом порту. Принять вызов НЛО?</p>
 
-        <% if (request.getAttribute("message") != null) { %>
-        <p> <%= request.getAttribute("message") %> </p>
-        <% } %>
+        <h2>Пролог</h2>
+        <p>Предистория...</p>
 
-        <form action="game" method="post">
-            <input type="radio" name="answer" value="accept">Принять вызов<br>
-            <input type="radio" name="answer" value="decline">Отклонить вызов<br>
-            <input type="submit" value="Ответить">
+        <p>Как ваше имя?</p>
+
+        <form action="start" method="post">
+            <label for="playerName">"Представьтесь, командир:"</label><br>
+            <input type="text" id="playerName" name="playerName"
+                   placeholder="Введите ваше имя" required
+                   value="${sessionScope.playerName != null ? sessionScope.playerName : ''}"><br><br>
+            <button type="submit">Начать приключение</button>
         </form>
 
     </body>

@@ -7,6 +7,7 @@
 
     <body>
         <h1>${sessionScope.result}</h1>
+
         <a href="hello">Начать заново</a>
 
         <hr> <!-- это горизонтальная линия -->
